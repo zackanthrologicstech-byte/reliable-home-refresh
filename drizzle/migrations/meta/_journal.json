@@ -8,6 +8,13 @@
       "when": 1797287671233,
       "tag": "0000_create_estimate_requests",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797536245229,
+      "tag": "0001_validate_public_estimate_requests",
+      "breakpoints": true
     }
   ]
 }
